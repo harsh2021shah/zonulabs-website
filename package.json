@@ -1,0 +1,14 @@
+{
+  "name": "zonulabs-website",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Static website for ZonuLabs",
+  "scripts": {
+    "dev": "tailwindcss -i ./src/tailwind.css -o ./assets/css/style.css --watch",
+    "build": "tailwindcss -i ./src/tailwind.css -o ./assets/css/style.css --minify",
+    "start": "npx --yes serve ."
+  },
+  "devDependencies": {
+    "tailwindcss": "^3.4.17"
+  }
+}
