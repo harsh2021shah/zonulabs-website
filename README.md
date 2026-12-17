@@ -55,8 +55,9 @@ This repository is public. A Web3Forms access key is meant to be visible in the 
 
 Before launch:
 
-- [ ] Add the Web3Forms key and send a test message
-- [ ] Add the Calendly link
+- [x] Add the Web3Forms key
+- [ ] Send a test message through the live form
+- [x] Add the Calendly link
 
 Later:
 
